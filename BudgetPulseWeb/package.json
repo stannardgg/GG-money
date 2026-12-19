@@ -1,0 +1,10 @@
+{
+  "name": "budgetpulse-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BudgetPulse Web — 接入 WorkBuddy 云服务（认证 + PostgreSQL + RLS）的跨端记账 PWA",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

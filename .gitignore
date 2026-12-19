@@ -1,0 +1,57 @@
+# ===== macOS 系统文件 =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ===== WorkBuddy / 本地智能体元数据（含本机路径，不随仓库发布） =====
+.workbuddy/
+.wbapp_*.genie
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== Swift Package Manager / Xcode 构建产物 =====
+.build/
+.swiftpm/
+DerivedData/
+*.xcresult
+xcuserdata/
+*.xcuserstate
+
+# ===== BudgetPulse macOS 端构建产物（由 Scripts/build_app.sh 重新生成） =====
+BudgetPulse/.build/
+BudgetPulse/Build/
+BudgetPulse/dist/
+
+# ===== 本地云服务配置（含 resourceId / publishableKey，按需自行填写） =====
+BudgetPulseWeb/public/cloud-config.js
+
+# ===== WorkBuddy 平台 SDK 本地副本（平台依赖，不随仓库发布） =====
+BudgetPulseWeb/public/vendor/workbuddy-cloud-sdk.js
+
+# ===== Node / 前端依赖与本地环境 =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*
+!.env.example
+
+# ===== 本地数据库 / 日志 / 临时文件 =====
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
